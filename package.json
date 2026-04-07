@@ -1,0 +1,11 @@
+{
+  "name": "wechat-ordering-miniapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

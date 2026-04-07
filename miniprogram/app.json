@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/customer/menu/menu",
+    "pages/customer/order-detail/order-detail",
+    "pages/admin/home/home",
+    "pages/admin/orders/orders",
+    "pages/admin/dishes/dishes"
+  ],
+  "window": {
+    "navigationBarTitleText": "点餐小程序",
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#ffffff"
+  },
+  "cloud": true,
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
