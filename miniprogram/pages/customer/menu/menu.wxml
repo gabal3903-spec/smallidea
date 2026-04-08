@@ -1,0 +1,27 @@
+<view class="page">
+  <view class="card header">
+    <view>Store: {{storeId}}</view>
+    <view>Table: {{tableNo}}</view>
+  </view>
+
+  <view class="card">
+    <block wx:for="{{dishes}}" wx:key="_id">
+      <view class="dish-row">
+        <view>
+          <view class="dish-name">{{item.name}}</view>
+          <view class="dish-price">$ {{(item.priceCents / 100).toFixed(2)}}</view>
+        </view>
+        <view class="actions">
+          <button size="mini" data-dish="{{item}}" data-delta="-1" bindtap="adjustQty">-</button>
+          <button size="mini" data-dish="{{item}}" data-delta="1" bindtap="adjustQty">+</button>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <view class="card">
+    <input placeholder="Remark (optional)" bindinput="onRemarkInput" />
+    <view class="summary">Items: {{itemCount}} / Total: $ {{totalText}}</view>
+    <button type="primary" bindtap="submitOrder">Submit (offline payment)</button>
+  </view>
+</view>

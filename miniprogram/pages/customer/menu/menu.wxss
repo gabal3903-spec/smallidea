@@ -1,0 +1,38 @@
+.page {
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dish-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.dish-name {
+  font-weight: 600;
+}
+
+.dish-price {
+  margin-top: 6rpx;
+  color: #ef6c00;
+}
+
+.actions {
+  display: flex;
+  gap: 12rpx;
+}
+
+.summary {
+  margin: 16rpx 0;
+  font-weight: 600;
+}

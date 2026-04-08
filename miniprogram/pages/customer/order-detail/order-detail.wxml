@@ -1,0 +1,9 @@
+<view class="page">
+  <view class="card">
+    <view>Order ID: {{orderId}}</view>
+    <view>Order No: {{orderNo}}</view>
+    <view>Store: {{storeId}}</view>
+    <view>Table: {{tableNo}}</view>
+    <view>Status: {{status}}</view>
+  </view>
+</view>
