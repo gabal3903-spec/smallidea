@@ -1,0 +1,14 @@
+<view class="page">
+  <block wx:for="{{items}}" wx:key="_id">
+    <view class="card dish-row">
+      <view>
+        <view>{{item.name}}</view>
+        <view class="price">$ {{(item.priceCents / 100).toFixed(2)}}</view>
+        <view>Status: {{item.status}}</view>
+      </view>
+      <button size="mini" data-id="{{item._id}}" data-status="{{item.status}}" bindtap="toggleDish">
+        {{item.status === 'on' ? 'Disable' : 'Enable'}}
+      </button>
+    </view>
+  </block>
+</view>

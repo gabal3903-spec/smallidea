@@ -1,0 +1,6 @@
+<view class="page">
+  <view class="card">Pending: {{pendingCount}}</view>
+  <view class="card">Cooking: {{cookingCount}}</view>
+  <button type="primary" bindtap="goOrders">Go to Orders</button>
+  <button bindtap="goDishes">Go to Dishes</button>
+</view>

@@ -1,0 +1,13 @@
+<view class="page">
+  <block wx:for="{{items}}" wx:key="_id">
+    <view class="card order-row">
+      <view>Order No: {{item.orderNo}}</view>
+      <view>Table: {{item.tableNo}}</view>
+      <view>Status: {{item.status}}</view>
+      <view class="btns">
+        <button size="mini" data-id="{{item._id}}" bindtap="toCooking">To Cooking</button>
+        <button size="mini" type="primary" data-id="{{item._id}}" bindtap="toDone">To Done</button>
+      </view>
+    </view>
+  </block>
+</view>

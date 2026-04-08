@@ -1,0 +1,17 @@
+.page {
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.order-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.btns {
+  display: flex;
+  gap: 12rpx;
+}

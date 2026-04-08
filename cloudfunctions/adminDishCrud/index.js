@@ -29,6 +29,8 @@ function requiresTargetId(action) {
 }
 
 function resolveCollection(action) {
+  if (action === 'listDishes') return 'dishes';
+  if (action === 'listCategories') return 'categories';
   if (action === 'createDish' || action === 'updateDish' || action === 'toggleDish') {
     return 'dishes';
   }
@@ -66,6 +68,12 @@ exports.main = async (event = {}, context = {}) => {
     }
 
     await assertStaffRole({ db, storeId, openid });
+
+    if (action === 'listDishes' || action === 'listCategories') {
+      const collectionName = resolveCollection(action);
+      const result = await db.collection(collectionName).where({ storeId }).get();
+      return ok({ items: (result && result.data) || [] });
+    }
 
     const nowISO = new Date().toISOString();
     const data = applyDishAction(action, { payload, nowISO });
