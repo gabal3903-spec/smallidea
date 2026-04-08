@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "seed": "node scripts/seed-dev-data.js"
   },
   "devDependencies": {
     "jest": "^29.7.0"
